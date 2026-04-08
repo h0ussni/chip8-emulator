@@ -344,8 +344,6 @@ void cpu_cycle(void) {
     uint8_t vx = (opcode & 0x0F00) >> 8;
 	uint8_t vy = (opcode & 0x00F0) >> 4;
 
-    printf("OPCODE: 0x%04X\n", opcode);
-
     if (opcode == 0x0000) {
         goto END_OF_CYCLE;
     }

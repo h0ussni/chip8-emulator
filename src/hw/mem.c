@@ -3,7 +3,7 @@
 #include <stdint.h>
 #include "mem.h"
 
-#define MEM_SIZE  4069
+#define MEM_SIZE  4096
 #define FONT_SIZE 80
 
 static uint8_t mem[MEM_SIZE];
